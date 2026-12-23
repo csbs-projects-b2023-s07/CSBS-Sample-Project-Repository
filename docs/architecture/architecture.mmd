@@ -1,0 +1,15 @@
+%% ILLUSTRATIVE SAMPLE ONLY
+%% Replace this diagram with the actual architecture of your project,
+%% then copy the updated diagram into the main README.md.
+flowchart TD
+    User([User])
+    UI[User Interface]
+    Logic[Application Logic]
+    Store[(Database or Storage)]
+    External[External Services, if applicable]
+
+    User -->|interacts with| UI
+    UI -->|sends requests| Logic
+    Logic -->|returns results| UI
+    Logic -->|reads and writes data| Store
+    Logic -.->|calls when needed| External
